@@ -1,0 +1,4 @@
+Food,1200.0
+Travel,6000.0
+Shopping,3000.0
+Others,2500.0
